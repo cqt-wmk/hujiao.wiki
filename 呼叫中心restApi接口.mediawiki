@@ -139,3 +139,44 @@ INVALID_ARGUMENT 参数不正确
                 "record_filepath2":"http://58.220.51.57:9091/226679.wav" --录音路径
             }
 </pre>
+===[GET]/emp_accounts?limit={limit}&offset={offset}&count={count}&agentstatus={agentstatus}&agentcallstatus={agentcallstatus} 获取坐席列表===
+*请求类型 GET
+*接口描述 获取坐席列表
+*请求内容
+**offset:表示返回数据的偏移量，如 offset=0
+**limit: 表示返回数据的最大笔数 如limit=10
+**count：表示返回数据是否包含总条数，语法为count=[false|true]，默认值为 false
+**agentstatus: 话务员员工的座席状态
+**agentcallstatus:话务员员工的呼叫状态
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{    
+"count":100,
+"items":[         
+            {								
+                "agentstatus": 0, 	--话务员员工的座席状态话务员员工的座席状态 未登录: 0,空闲:1,未就绪:2,							
+                "agentcallstatus": 0, 	--0呼入限制 1呼出限制 2都限制
+                ...
+            }, 								    
+...     
+] 
+}
+</pre>
+
+===[GET]/emp_accounts/{emp_acc_id} 获取坐席详情列表===
+*请求类型 GET
+*接口描述 获取坐席详情列表
+*请求内容
+**emp_acc_id:登录帐号
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{    							
+                "agentstatus": 0, 	--话务员员工的座席状态话务员员工的座席状态 未登录: 0,空闲:1,未就绪:2,							
+                "agentcallstatus": 0, 	--0呼入限制 1呼出限制 2都限制
+                ...					  
+}
+</pre>
