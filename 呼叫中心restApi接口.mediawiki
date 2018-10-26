@@ -180,3 +180,29 @@ INVALID_ARGUMENT 参数不正确
                 ...					  
 }
 </pre>
+
+===[GET]/cticdrs/actions/counts?begintime={begintime}&entime={entime}&dept={dept}&emp_acc_number={emp_acc_number} 获取话单统计===
+*请求类型 GET
+*接口描述 获取话单统计列表
+*请求内容
+**begintime:开始时间
+**endtime:结束时间
+**dept:部门
+**emp_acc_number：坐席号
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"items":
+[
+{    	
+                "dept":"",	--部门					
+                "succed_count": 0.40770465489567, 	--统计各支队\坐席的通话接通率							
+                "int_count": 182, 	--呼入数量
+                "fali_count": 182, 	--排队未拨入数量
+                "out_count": 182, 	--呼出数量				  
+}
+]
+}
+</pre>
