@@ -76,8 +76,8 @@ INVALID_ARGUMENT 参数不正确
 **callee_id_number:被叫号码
 **b_calltype：1-外线直接呼入 2-队列呼入 3-内线呼入 4-转接呼入 8-多方通话
 **linktimes:通话时长
-**date_start: 开始时间
-**date_end:结束时间
+**date_start: 开始时间--话务单的仅支持自然月内范围查找 下同
+**date_end:结束时间--话务单的仅支持自然月内范围查找 下同
 
 *响应代码
 **200 操作成功
