@@ -20,18 +20,11 @@ Content-Type: application/json
 ==错误code信息==
 <pre>
 {
-CEDU/
+CALL/
 INVALID_ARGUMENT 参数不正确
 }
 </pre>
 ==数据结构==
-
-===USER 用户信息===
-<pre>
-{
-
-}
-</pre>
 ==/api 接口==
 ===[GET]/blacklists?telnum={telnum}&type={type}&offset={offset}&limit={limit}&count={count} 获取黑名单列表===
 *请求类型 GET
