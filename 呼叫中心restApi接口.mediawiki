@@ -138,6 +138,8 @@ INVALID_ARGUMENT 参数不正确
 "items":[         
             {								
                 "id":623, --id
+                "caller_id_number":"100021_6006", 主叫号码
+                "callee_id_number":"13635222331",被叫号码
                 "direction":"outbound",--呼叫方向 inbound=主叫方 outbound=被叫方--需要提供enum
                 "a_calltype":2, --A-leg 类型  1-外线呼入 2-内线 呼出 
                 "b_calltype":0,--B-leg 类型  1-外线直接呼入 2-队列呼入 3-内线呼入 4-转接呼入 8-多方通话
