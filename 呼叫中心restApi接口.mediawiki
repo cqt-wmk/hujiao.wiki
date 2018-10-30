@@ -223,16 +223,18 @@ INVALID_ARGUMENT 参数不正确
 }
 </pre>
 
-===[GET]/emp_accounts/{emp_acc_id} 获取坐席详情列表===
+===[GET]/emp_accounts/{emp_acc_id} 获取坐席详情===
 *请求类型 GET
-*接口描述 获取坐席详情列表
+*接口描述 获取坐席详情
 *请求内容
 **emp_acc_id:登录帐号
 *响应代码
 **200 操作成功
 *响应示例
 <pre>
-{    							
+{    			
+                "dpid":"1111",  ---部门 id	
+                "emp_acc_id":"1001"  ---登录帐号					
                 "agentstatus": 0, 	--话务员员工的座席状态话务员员工的座席状态 未登录: 0,空闲:1,未就绪:2,							
                 "agentcallstatus": 0, 	--0呼入限制 1呼出限制 2都限制
                 ...					  
