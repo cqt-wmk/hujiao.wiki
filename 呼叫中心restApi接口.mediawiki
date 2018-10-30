@@ -212,8 +212,10 @@ INVALID_ARGUMENT 参数不正确
 "count":100,
 "items":[         
             {	
-                "dpid":"1111",  ---部门 id	
-                "emp_acc_id":"1001"  ---登录帐号						
+                "dpid":"1111",  ---部门 id
+                "dpname":"",       	
+                "emp_acc_id":"1001"  ---登录帐号	
+                "name":""     姓名					
                 "agentstatus": 0, 	--话务员员工的座席状态话务员员工的座席状态 未登录: 0,空闲:1,未就绪:2,							
                 "agentcallstatus": 0, 	--0呼入限制 1呼出限制 2都限制
                 ...
@@ -233,10 +235,13 @@ INVALID_ARGUMENT 参数不正确
 *响应示例
 <pre>
 {    			
-                "dpid":"1111",  ---部门 id	
-                "emp_acc_id":"1001"  ---登录帐号					
+                "dpid":"1111",  ---部门 id
+                "dpname":"",       	
+                "emp_acc_id":"1001"  ---登录帐号	
+                "name":""     姓名					
                 "agentstatus": 0, 	--话务员员工的座席状态话务员员工的座席状态 未登录: 0,空闲:1,未就绪:2,							
                 "agentcallstatus": 0, 	--0呼入限制 1呼出限制 2都限制
+                ...
                 ...					  
 }
 </pre>
