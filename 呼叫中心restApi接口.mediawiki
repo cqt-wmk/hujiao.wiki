@@ -26,6 +26,62 @@ INVALID_ARGUMENT 参数不正确
 </pre>
 ==数据结构==
 ==/api 接口==
+===[POST]/blacklists 新增黑名单===
+*请求类型 GET
+*接口描述 新增黑名单
+*请求内容
+<pre>
+{
+ "telnum": "13075878520", --限制号码																					
+ "memo": "", 	--备忘录		
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+   
+       
+            {								
+                "autoid": 4, 								
+                "type": 1, 	--0呼入限制 1呼出限制 2都限制
+                "code": 0, 	--全局唯一标识
+                "telnum": "13075878520", --限制号码						
+                "creatortime": "2018-10-19 15:30:14", 	--创建时间
+                "lastmodifyer": "", 																
+                "memo": "", 	--备忘录							
+                "company_code": "100088", --所属企业,如果这里为system，表示为系统级的
+                "chanid": ""	--所属渠道
+            }						    
+</pre>
+===[DELETE]/blacklists/{autoid} 删除黑名单===
+*请求类型 DELETE
+*接口描述 删除黑名单
+*请求内容
+<pre>
+{
+ "telnum": "13075878520", --限制号码																					
+ "memo": "", 	--备忘录		
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+   
+       
+            {								
+                "autoid": 4, 								
+                "type": 1, 	--0呼入限制 1呼出限制 2都限制
+                "code": 0, 	--全局唯一标识
+                "telnum": "13075878520", --限制号码						
+                "creatortime": "2018-10-19 15:30:14", 	--创建时间
+                "lastmodifyer": "", 																
+                "memo": "", 	--备忘录							
+                "company_code": "100088", --所属企业,如果这里为system，表示为系统级的
+                "chanid": ""	--所属渠道
+            }						    
+</pre>
 ===[GET]/blacklists?telnum={telnum}&type={type}&offset={offset}&limit={limit}&count={count} 获取黑名单列表===
 *请求类型 GET
 *接口描述 获取黑名单列表
