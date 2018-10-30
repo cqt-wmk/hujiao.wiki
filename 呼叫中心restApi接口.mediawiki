@@ -114,7 +114,7 @@ INVALID_ARGUMENT 参数不正确
 }
 </pre>
 
-===[GET]/cticdrs?limit={limit}&offset={offset}&count={count}&caller_id_number={caller_id_number}&callee_id_number={callee_id_number}&date_start={date_start}&date_end={date_end}&b_calltype={b_calltype} 获取话单列表===
+===[GET]/cticdrs?limit={limit}&offset={offset}&count={count}&caller_id_number={caller_id_number}&callee_id_number={callee_id_number}&date_start={date_start}&date_end={date_end}&b_calltype={b_calltype}&dpid={dpid} 获取话单列表===
 *请求类型 GET
 *接口描述 获取话单列表
 *请求内容
@@ -127,6 +127,7 @@ INVALID_ARGUMENT 参数不正确
 **linktimes:通话时长
 **date_start: 开始时间--话务单的仅支持自然月内范围查找 下同
 **date_end:结束时间--话务单的仅支持自然月内范围查找 下同
+**dpid:部门 id
 
 *响应代码
 **200 操作成功
@@ -152,8 +153,8 @@ INVALID_ARGUMENT 参数不正确
                 "linktimes":7200,--通话时长
                 "sip_hangup_disposition":"send_bye",--挂机方             
                 "leavemsg_filepath":"",--留言路径
-                "record_filepath2":"http://58.220.51.57:9091/226679.wav" --录音路径
-
+                "record_filepath2":"http://58.220.51.57:9091/226679.wav", --录音路径
+                "dpid":"111"
             }, 								    
 ...     
 ] 
