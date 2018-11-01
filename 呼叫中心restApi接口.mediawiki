@@ -242,9 +242,9 @@ INVALID_ARGUMENT 参数不正确
                 ...					  
 }
 </pre>
-===[GET]/cticdrs/action/sync?limit={limit}&offset={offset}&count={count}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype} 获取话单列表===
+===[GET]/cticdrs/action/sync?limit={limit}&offset={offset}&count={count}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype} 获取话单列表（同步使用）===
 *请求类型 GET
-*接口描述 获取话单列表
+*接口描述 获取话单列表（同步使用）
 *请求内容
 **offset:表示返回数据的偏移量，如 offset=0
 **limit: 表示返回数据的最大笔数 如limit=10
