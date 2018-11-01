@@ -109,7 +109,7 @@ INVALID_ARGUMENT 参数不正确
 }
 </pre>
 
-===[GET]/cticdrs?limit={limit}&offset={offset}&count={count}&caller_id_number={caller_id_number}&callee_id_number={callee_id_number}&date_start={date_start}&date_end={date_end}&b_calltype={b_calltype}&dpid={dpid} 获取话单列表===
+===[GET]/cticdrs?limit={limit}&offset={offset}&count={count}&caller_id_number={caller_id_number}&callee_id_number={callee_id_number}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype}&dpid={dpid} 获取话单列表===
 *请求类型 GET
 *接口描述 获取话单列表
 *请求内容
@@ -120,8 +120,8 @@ INVALID_ARGUMENT 参数不正确
 **callee_id_number:被叫号码
 **b_calltype：1-外线直接呼入 2-队列呼入 3-内线呼入 4-转接呼入 8-多方通话
 **linktimes:通话时长
-**date_start: 开始时间--话务单的仅支持自然月内范围查找 下同
-**date_end:结束时间--话务单的仅支持自然月内范围查找 下同
+**start_stamp_begin: 呼叫开始时间起--话务单的仅支持自然月内范围查找 下同
+**start_stamp_end:呼叫开始时间止--话务单的仅支持自然月内范围查找 下同
 **dpid:部门 id
 
 *响应代码
@@ -240,5 +240,47 @@ INVALID_ARGUMENT 参数不正确
                 "agentcallstatus": 0, 	--0呼入限制 1呼出限制 2都限制
                 ...
                 ...					  
+}
+</pre>
+===[GET]/cticdrs/action/sync?limit={limit}&offset={offset}&count={count}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype} 获取话单列表===
+*请求类型 GET
+*接口描述 获取话单列表
+*请求内容
+**offset:表示返回数据的偏移量，如 offset=0
+**limit: 表示返回数据的最大笔数 如limit=10
+**count：表示返回数据是否包含总条数，语法为count=[false|true]，默认值为 false
+**start_stamp_begin: 呼叫开始时间起--话务单的仅支持自然月内范围查找 下同
+**start_stamp_end:呼叫开始时间止--话务单的仅支持自然月内范围查找 下同
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{    
+"count":100,
+"items":[         
+            {								
+                "id":623, --id
+                "caller_id_number":"100021_6006", 主叫号码
+                "callee_id_number":"13635222331",被叫号码
+                "direction":"outbound",--呼叫方向 inbound=主叫方 outbound=被叫方--需要提供enum
+                "a_calltype":2, --A-leg 类型  1-外线呼入 2-内线 呼出 
+                "b_calltype":0,--B-leg 类型  1-外线直接呼入 2-队列呼入 3-内线呼入 4-转接呼入 8-多方通话
+                "start_stamp":"2018/10/23 10:40",--开始时间
+                "answer_stamp":"2018/10/23 10:40",--振铃时间/响铃时间
+                "bridge_stamp":"2018/10/23 10:40",--接通时间点
+                "first_bridge_on":1540262457,--接通时间点(第一次)
+                "ringtimes":0,--振铃时长
+                "ringbacktimes":14,--回铃时长(第一次)
+                "end_stamp":"2018/10/23 12:40",--结束时间
+                "duration":7215,--总时长
+                "billsec":7214,--计费时长
+                "linktimes":7200,--通话时长
+                "sip_hangup_disposition":"send_bye",--挂机方             
+                "leavemsg_filepath":"",--留言路径
+                "record_filepath2":"http://58.220.51.57:9091/226679.wav", --录音路径
+                "dpid":"111"
+            }, 								    
+...     
+] 
 }
 </pre>
