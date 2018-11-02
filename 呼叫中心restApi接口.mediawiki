@@ -2,6 +2,7 @@
 ==用户指引==
 ===请求地址===
 ====本地环境：http://localhost:xx/v0.1====
+====本地环境：http://58.220.51.49:7878/v0.1====
 ===web页面===
 ===异常处理===
 *接口调失败统一返回格式
@@ -10,7 +11,7 @@ HTTP/1.1 400 BadRequest
 Content-Type: application/json
  
 {
-"code":"EDU/REQUIRE_ARGUMENT",
+"code":"CALL/REQUIRE_ARGUMENT",
 "message":"{error message}",
 "request_id":"1234567",
 "host_id":"{server identity}",
