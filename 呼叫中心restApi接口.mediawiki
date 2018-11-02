@@ -209,14 +209,13 @@ INVALID_ARGUMENT 参数不正确
 "count":100,
 "items":[         
             {	
+                "autoid":""   --坐席表的自增id
                 "emp_acc_id":""  ---坐席工号
+                "name":""     姓名	
                 "dpid":"1111",  ---部门 id
                 "dpname":"",       	
-                "emp_acc_id":"1001"  ---登录帐号	
-                "name":""     姓名					
                 "agentstatus": 0, 	--话务员员工的座席状态话务员员工的座席状态 未登录: 0,空闲:1,未就绪:2,							
-                "agentcallstatus": 0, 	--0呼入限制 1呼出限制 2都限制
-                ...
+                "agentcallstatus": 0, 	--0话务员员工的呼叫状态  在线:1 , 回铃:4,b振铃 :5,b通话中:8,b发起会议中:90,b会议中:9,b强插中:10,b呼叫保持中:11,b监听中:12,b正在转接:13, 不在线:100
             }, 								    
 ...     
 ] 
@@ -233,15 +232,13 @@ INVALID_ARGUMENT 参数不正确
 *响应示例
 <pre>
 {    			
+                "autoid":""   --坐席表的自增id
                 "emp_acc_id":""  ---坐席工号
+                "name":""     姓名	
                 "dpid":"1111",  ---部门 id
                 "dpname":"",       	
-                "emp_acc_id":"1001"  ---登录帐号	
-                "name":""     姓名					
                 "agentstatus": 0, 	--话务员员工的座席状态话务员员工的座席状态 未登录: 0,空闲:1,未就绪:2,							
-                "agentcallstatus": 0, 	--0呼入限制 1呼出限制 2都限制
-                ...
-                ...					  
+                "agentcallstatus": 0, 	--0话务员员工的呼叫状态  在线:1 , 回铃:4,b振铃 :5,b通话中:8,b发起会议中:90,b会议中:9,b强插中:10,b呼叫保持中:11,b监听中:12,b正在转接:13, 不在线:100			  
 }
 </pre>
 ===[GET]/cticdrs/actions/sync?limit={limit}&offset={offset}&count={count}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype} 获取话单列表（同步使用）===
