@@ -26,7 +26,7 @@ INVALID_ARGUMENT 参数不正确
 }
 </pre>
 ==数据结构==
-===blacklist===
+===BLACKLIST===
 <pre>
             {								
                 "autoid": 4, 								
@@ -48,7 +48,7 @@ INVALID_ARGUMENT 参数不正确
 <pre>
 {
  "telnum": "13075878520", --限制号码								   
- "type": 1, 	--0呼入限制 1呼出限制 2都限制						
+ "type": 1, 	--1呼入限制 2呼出限制 3都限制						
  "memo": "", 	--备忘录		
 }
 </pre>
@@ -67,17 +67,7 @@ INVALID_ARGUMENT 参数不正确
 **200 操作成功
 *响应示例
 <pre>
-            {								
-                "autoid": 4, 								
-                "type": 1, 	--0呼入限制 1呼出限制 2都限制
-                "code": 0, 	--全局唯一标识
-                "telnum": "13075878520", --限制号码						
-                "creatortime": "2018-10-19 15:30:14", 	--创建时间
-                "lastmodifyer": "", 																
-                "memo": "", 	--备忘录							
-                "company_code": "100088", --所属企业,如果这里为system，表示为系统级的
-                "chanid": ""	--所属渠道
-            }						    
+BLACKLIST						    
 </pre>
 ===[GET]/blacklists?telnum={telnum}&type={type}&offset={offset}&limit={limit}&count={count} 获取黑名单列表===
 *请求类型 GET
@@ -95,17 +85,7 @@ INVALID_ARGUMENT 参数不正确
 {    
 "count":100,
 "items":[         
-            {								
-                "autoid": 4, 								
-                "type": 1, 	--0呼入限制 1呼出限制 2都限制
-                "code": 0, 	--全局唯一标识
-                "telnum": "13075878520", --限制号码						
-                "creatortime": "2018-10-19 15:30:14", 	--创建时间
-                "lastmodifyer": "", 																
-                "memo": "", 	--备忘录							
-                "company_code": "100088", --所属企业,如果这里为system，表示为系统级的
-                "chanid": ""	--所属渠道
-            }, 								    
+BLACKLIST, 								    
 ...     
 ] 
 }
