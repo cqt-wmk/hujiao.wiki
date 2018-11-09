@@ -221,7 +221,7 @@ BLACKLIST, 								    
                 "agentcallstatus": 0, 	--0话务员员工的呼叫状态  在线:1 , 回铃:4,b振铃 :5,b通话中:8,b发起会议中:90,b会议中:9,b强插中:10,b呼叫保持中:11,b监听中:12,b正在转接:13, 不在线:100			  
 }
 </pre>
-===[GET]/cticdrs/actions/sync?limit={limit}&offset={offset}&count={count}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype} 获取话单列表（同步使用）===
+===[GET]/cticdrs/actions/sync?limit={limit}&offset={offset}&count={count}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}获取话单列表（同步使用）===
 *请求类型 GET
 *接口描述 获取话单列表（同步使用）
 *请求内容
