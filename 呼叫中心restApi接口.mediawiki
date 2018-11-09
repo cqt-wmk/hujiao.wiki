@@ -228,8 +228,8 @@ BLACKLIST, 								    
 **offset:表示返回数据的偏移量，如 offset=0
 **limit: 表示返回数据的最大笔数 如limit=10
 **count：表示返回数据是否包含总条数，语法为count=[false|true]，默认值为 false
-**start_stamp_begin: 呼叫开始时间起--话务单的仅支持自然月内范围查找 下同
-**start_stamp_end:呼叫开始时间止--话务单的仅支持自然月内范围查找 下同
+**start_stamp_begin: 呼叫开始时间起--话务单的仅支持自然月内范围查找 与start_stamp_end时间间隔不超过30分钟
+**start_stamp_end:呼叫开始时间止--话务单的仅支持自然月内范围查找  与start_stamp_begin时间间隔不超过30分钟
 *响应代码
 **200 操作成功
 *响应示例
