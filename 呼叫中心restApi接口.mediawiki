@@ -11,7 +11,7 @@ HTTP/1.1 400 BadRequest
 Content-Type: application/json
  
 {
-"code":"CALL/REQUIRE_ARGUMENT",
+"code":"CLOUDCC_API/REQUIRE_ARGUMENT",
 "message":"{error message}",
 "request_id":"1234567",
 "host_id":"{server identity}",
@@ -20,10 +20,11 @@ Content-Type: application/json
 </pre>
 ==错误code信息==
 <pre>
-{
-CALL/
+CLOUDCC_API/
 INVALID_ARGUMENT 参数不正确
-}
+TELNUM_IS_NULL 号码不能为空
+TYPE_ILLEGAL 类型值只能为1,2,3
+RECORD_EXISTED记录已经存在
 </pre>
 ==数据结构==
 ===BLACKLIST===
