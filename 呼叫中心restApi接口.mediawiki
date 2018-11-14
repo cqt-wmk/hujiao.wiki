@@ -92,7 +92,7 @@ BLACKLIST, 								    
 }
 </pre>
 
-===[GET]/cticdrs?limit={limit}&offset={offset}&count={count}&caller_id_number={caller_id_number}&callee_id_number={callee_id_number}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype}&dpid={dpid} 获取话单列表===
+===[GET]/cticdrs?limit={limit}&offset={offset}&count={count}&caller_id_number={caller_id_number}&callee_id_number={callee_id_number}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype}&dpid={dpid}&a_calltype={a_calltype} 获取话单列表===
 *请求类型 GET
 *接口描述 获取话单列表
 *请求内容
@@ -101,6 +101,7 @@ BLACKLIST, 								    
 **count：表示返回数据是否包含总条数，语法为count=[false|true]，默认值为 false
 **caller_id_number: 主叫号码
 **callee_id_number:被叫号码
+**a_calltype: A-leg 类型  1-外线呼入 2-内线 呼出 
 **b_calltype：1-外线直接呼入 2-队列呼入 3-内线呼入 4-转接呼入 8-多方通话
 **linktimes:通话时长
 **start_stamp_begin: 呼叫开始时间起--话务单的仅支持自然月内范围查找 下同
