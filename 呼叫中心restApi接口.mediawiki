@@ -92,15 +92,15 @@ BLACKLIST, 								    
 }
 </pre>
 
-===[GET]/cticdrs?limit={limit}&offset={offset}&count={count}&caller_id_number={caller_id_number}&callee_id_number={callee_id_number}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype}&dpid={dpid}&a_calltype={a_calltype} 获取话单列表===
+===[GET]/cticdrs?limit={limit}&offset={offset}&count={count}&real_caller={real_caller}&real_callee={real_callee}&start_stamp_begin={start_stamp_begin}&start_stamp_end={start_stamp_end}&b_calltype={b_calltype}&dpid={dpid}&a_calltype={a_calltype} 获取话单列表===
 *请求类型 GET
 *接口描述 获取话单列表
 *请求内容
 **offset:表示返回数据的偏移量，如 offset=0
 **limit: 表示返回数据的最大笔数 如limit=10
 **count：表示返回数据是否包含总条数，语法为count=[false|true]，默认值为 false
-**caller_id_number: 主叫号码
-**callee_id_number:被叫号码
+**real_caller: 主叫号码
+**real_callee:被叫号码
 **a_calltype: A-leg 类型  1-外线呼入 2-内线 呼出 
 **b_calltype：1-外线直接呼入 2-队列呼入 3-内线呼入 4-转接呼入 8-多方通话
 **linktimes:通话时长
