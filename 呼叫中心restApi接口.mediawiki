@@ -117,8 +117,10 @@ BLACKLIST, 								    
 "items":[         
             {								
                 "id":623, --id
-                "caller_id_number":"100021_6006", 主叫号码
-                "callee_id_number":"13635222331",被叫号码
+                "caller_id_number":"100021_6006", --主叫号码 取消使用
+                "callee_id_number":"13635222331",--被叫号码 取消使用
+                "real_caller":"100021_6006", --主叫号码 正式使用这个
+                "real_callee":"13635222331", --被叫号码 正式使用这个
                 "direction":"outbound",--呼叫方向 inbound=主叫方 outbound=被叫方--需要提供enum
                 "a_calltype":2, --A-leg 类型  1-外线呼入 2-内线 呼出 
                 "b_calltype":0,--B-leg 类型  1-外线直接呼入 2-队列呼入 3-内线呼入 4-转接呼入 8-多方通话
@@ -153,8 +155,12 @@ BLACKLIST, 								    
 *响应示例
 <pre>
      
-            {								
+                       {								
                 "id":623, --id
+                "caller_id_number":"100021_6006", --主叫号码 取消使用
+                "callee_id_number":"13635222331",--被叫号码 取消使用
+                "real_caller":"100021_6006", --主叫号码 正式使用这个
+                "real_callee":"13635222331", --被叫号码 正式使用这个
                 "direction":"outbound",--呼叫方向 inbound=主叫方 outbound=被叫方--需要提供enum
                 "a_calltype":2, --A-leg 类型  1-外线呼入 2-内线 呼出 
                 "b_calltype":0,--B-leg 类型  1-外线直接呼入 2-队列呼入 3-内线呼入 4-转接呼入 8-多方通话
@@ -170,7 +176,8 @@ BLACKLIST, 								    
                 "linktimes":7200,--通话时长
                 "sip_hangup_disposition":"send_bye",--挂机方             
                 "leavemsg_filepath":"",--留言路径
-                "record_filepath2":"http://58.220.51.57:9091/226679.wav" --录音路径
+                "record_filepath2":"http://58.220.51.57:9091/226679.wav", --录音路径
+                "dpid":"111"
             }
 </pre>
 ===[GET]/emp_accounts?limit={limit}&offset={offset}&count={count}&agentstatus={agentstatus}&agentcallstatus={agentcallstatus}&dpid={dpid} 获取坐席列表===
