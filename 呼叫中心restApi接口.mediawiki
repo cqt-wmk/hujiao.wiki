@@ -136,7 +136,7 @@ BLACKLIST, 								    
                 "linktimes":7200,--通话时长
                 "sip_hangup_disposition":"send_bye",--挂机方             
                 "leavemsg_filepath":"",--留言路径
-                "record_filepath2":"http://58.220.51.57:9091/226679.wav", --录音路径
+                "record_filepath":"http://58.220.51.57:9091/226679.wav", --录音路径
                 "dpid":"111"
             }, 								    
 ...     
@@ -176,7 +176,7 @@ BLACKLIST, 								    
                 "linktimes":7200,--通话时长
                 "sip_hangup_disposition":"send_bye",--挂机方             
                 "leavemsg_filepath":"",--留言路径
-                "record_filepath2":"http://58.220.51.57:9091/226679.wav", --录音路径
+                "record_filepath":"http://58.220.51.57:9091/226679.wav", --录音路径
                 "dpid":"111"
             }
 </pre>
