@@ -272,3 +272,58 @@ BLACKLIST, 								    
 ] 
 }
 </pre>
+
+===[POST]/emp_accounts/{emp_acc_id}/extension 获取分机信息===
+*请求类型 POST
+*接口描述 获取分机信息
+*请求内容
+{
+"password":"" --坐席密码 ，加密
+}
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+  emp_acc_id	"1001" ,                               坐席号
+  emp_acc_ext	"1001",                                坐席绑定分机号
+  extnum	"1001",                                分机号
+  secret	"d477887b0636e5d87f79cc25c99d7dc9",    分机密码
+
+}
+</pre>
+
+===[GET]/pbxs 获取后台pbx列表===
+*请求类型 GET
+*接口描述 获取后台pbx列表
+*请求内容
+**无
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+    "items": [
+        {
+            "pbxhost": "58.220.51.25",
+            "siplocalport": 18137,
+            "enable": 1
+        },
+        {
+            "pbxhost": "58.220.51.23",
+            "siplocalport": 18137,
+            "enable": 1
+        },
+        {
+            "pbxhost": "58.220.51.22",
+            "siplocalport": 18137,
+            "enable": 1
+        },
+        {
+            "pbxhost": "58.220.51.21",
+            "siplocalport": 18137,
+            "enable": 1
+        }
+    ]
+}
+</pre>
