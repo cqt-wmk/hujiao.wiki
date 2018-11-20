@@ -276,10 +276,14 @@ BLACKLIST, 								    
 ===[POST]/emp_accounts/{emp_acc_id}/extension 获取分机信息===
 *请求类型 POST
 *接口描述 获取分机信息
+*url参数
+**emp_acc_id:登录帐号
 *请求内容
+<pre>
 {
 "password":"" --坐席密码 ，加密
 }
+</pre>
 *响应代码
 **200 操作成功
 *响应示例
