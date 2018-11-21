@@ -35,7 +35,7 @@ RECORD_EXISTED记录已经存在
                 "code": 0, 	--全局唯一标识
                 "telnum": "13075878520", --限制号码						
                 "creatortime": "2018-10-19 15:30:14", 	--创建时间
-                                                "lastmodifyer":"", 														
+                "lastmodifyer":"", 														
                 "memo": "", 	--备忘录							
                 "company_code": "100088", --所属企业,如果这里为system，表示为系统级的
                 "chanid": ""	--所属渠道
