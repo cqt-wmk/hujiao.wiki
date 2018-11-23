@@ -338,3 +338,19 @@ BLACKLIST, 								    
     ]
 }
 </pre>
+==/spi 接口==
+==={uri}?real_caller={real_caller}  12122短信回调接口===
+*请求类型 POST
+*接口描述 12122短信回调接口
+*请求内容
+**real_caller   用户号码
+
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"result":"yes",  ---yes:短信调用成功
+"real_caller":true
+}					    
+</pre>
