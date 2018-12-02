@@ -280,7 +280,7 @@ BLACKLIST, 								    
 ] 
 }
 </pre>
-==内部接口==
+==内部接口（无版本号的）==
 ===[POST]/emp_accounts/{emp_acc_id}/extension 获取分机信息===
 *请求类型 POST
 *接口描述 获取分机信息
