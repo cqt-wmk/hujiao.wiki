@@ -280,8 +280,8 @@ BLACKLIST, 								    
 ] 
 }
 </pre>
-===内部接口===
-====[POST]/emp_accounts/{emp_acc_id}/extension 获取分机信息====
+==内部接口==
+===[POST]/emp_accounts/{emp_acc_id}/extension 获取分机信息===
 *请求类型 POST
 *接口描述 获取分机信息
 *url参数
@@ -305,7 +305,7 @@ BLACKLIST, 								    
 }
 </pre>
 
-====[GET]/pbxs 获取后台pbx服务器列表====
+===[GET]/pbxs 获取后台pbx服务器列表===
 *请求类型 GET
 *接口描述 获取后台pbx列表
 *请求内容
